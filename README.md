@@ -1,6 +1,4 @@
-<p align="center">
-  <img src="banner.png" alt="Jikaya Banner" width="100%" />
-</p>
+
 
 <h1 align="center">Hi, ich bin <strong>Jikaya</strong> 👋</h1>
 <p align="center">
@@ -19,10 +17,6 @@
 ---
 
 ## 🏋️ Mein Projekt: AthleSphere
-
-<p align="center">
-  <img src="athlesphere-logo.png" alt="AthleSphere Logo" width="120" />
-</p>
 
 <p align="center">
   <strong>AthleSphere</strong> ist eine Fitness-App für:
